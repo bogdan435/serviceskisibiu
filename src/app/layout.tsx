@@ -6,9 +6,13 @@ import ScrollTop from "@/components/ui/ScrollTop";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 
 export const metadata = {
+  metadataBase: new URL("https://serviceskisibiu.ro"),
   title: "Precision Ski Lab | Service Ski Premium Sibiu",
   description:
     "Service ski premium în Sibiu. Diagnostic tehnic și service complet A-Z realizat manual.",
+  alternates: {
+    canonical: "https://serviceskisibiu.ro",
+  },
 };
 
 export default function RootLayout({
