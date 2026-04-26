@@ -1,0 +1,13 @@
+<svg width="700" height="120" viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="white" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M40 70 L60 40 L80 70"/>
+    <path d="M50 70 L60 55 L70 70"/>
+    <path d="M20 70 A40 40 0 0 1 100 70"/>
+  </g>
+  <text x="140" y="65" fill="white" font-size="22" letter-spacing="5" font-family="Manrope, sans-serif">
+    PRECISION SKI LAB
+  </text>
+  <text x="140" y="95" fill="#888888" font-size="12" letter-spacing="6" font-family="Manrope, sans-serif">
+    SIBIU
+  </text>
+</svg>

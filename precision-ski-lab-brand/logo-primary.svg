@@ -1,0 +1,15 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Precision Ski Lab Sibiu - Primary Logo</title>
+  <desc id="desc">Premium minimalist ski service logo with alpine precision symbol and wordmark.</desc>
+  <rect width="1200" height="520" fill="#0A0A0A"/>
+  <g transform="translate(600 142)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-118 48 A118 118 0 0 1 118 48" stroke-width="6"/>
+    <path d="M-92 78 L0 -64 L92 78" stroke-width="10"/>
+    <path d="M-38 78 L0 20 L38 78" stroke-width="8"/>
+    <path d="M-45 8 L0 62 L45 8" stroke-width="6" opacity="0.72"/>
+  </g>
+  <text x="600" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, Inter, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="18">PRECISION SKI LAB</text>
+  <line x1="348" y1="390" x2="504" y2="390" stroke="#888888" stroke-width="3"/>
+  <text x="600" y="404" text-anchor="middle" fill="#D1D5DB" font-family="Manrope, Inter, Arial, sans-serif" font-size="24" font-weight="300" letter-spacing="20">SIBIU</text>
+  <line x1="696" y1="390" x2="852" y2="390" stroke="#888888" stroke-width="3"/>
+</svg>

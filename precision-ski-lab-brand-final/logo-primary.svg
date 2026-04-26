@@ -1,0 +1,15 @@
+<svg width="600" height="240" viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="white" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M220 100 A80 80 0 0 1 380 100"/>
+    <path d="M260 100 L300 50 L340 100"/>
+    <path d="M280 100 L300 70 L320 100"/>
+  </g>
+  <text x="300" y="165" text-anchor="middle" fill="white" font-size="26" letter-spacing="8" font-family="Manrope, sans-serif">
+    PRECISION SKI LAB
+  </text>
+  <line x1="190" y1="190" x2="260" y2="190" stroke="#666666"/>
+  <line x1="340" y1="190" x2="410" y2="190" stroke="#666666"/>
+  <text x="300" y="195" text-anchor="middle" fill="#888888" font-size="13" letter-spacing="10" font-family="Manrope, sans-serif">
+    SIBIU
+  </text>
+</svg>

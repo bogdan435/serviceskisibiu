@@ -1,0 +1,14 @@
+<svg width="360" height="132" viewBox="0 0 360 132" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Precision Ski Lab Sibiu - Navbar Logo</title>
+  <desc id="desc">Compact navbar logo for Precision Ski Lab.</desc>
+  <g transform="translate(180 42)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-49 21 A49 49 0 0 1 49 21" stroke-width="3"/>
+    <path d="M-38 34 L0 -28 L38 34" stroke-width="5"/>
+    <path d="M-16 34 L0 8 L16 34" stroke-width="4"/>
+    <path d="M-18 3 L0 27 L18 3" stroke-width="3" opacity="0.72"/>
+  </g>
+  <text x="180" y="98" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, Inter, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="11">SKI LAB</text>
+  <line x1="104" y1="116" x2="140" y2="116" stroke="#888888" stroke-width="2"/>
+  <text x="180" y="122" text-anchor="middle" fill="#D1D5DB" font-family="Manrope, Inter, Arial, sans-serif" font-size="12" font-weight="300" letter-spacing="8">SIBIU</text>
+  <line x1="220" y1="116" x2="256" y2="116" stroke="#888888" stroke-width="2"/>
+</svg>
